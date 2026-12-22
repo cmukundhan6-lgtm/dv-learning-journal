@@ -1,2 +1,2 @@
 # dv-learning-journal
-summary of my learning  
+summary of my learning...
